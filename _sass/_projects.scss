@@ -421,6 +421,31 @@
     font-size: .85rem;
 }
 
+.project-case-study-embed {
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 85vw;
+    max-width: 1200px;
+    margin: 0 0 2.5rem;
+}
+
+.project-case-study-embed iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 1px solid #d8e0ea;
+    border-radius: 14px;
+    background: #1f1f20;
+}
+
+.project-case-study-embed figcaption {
+    margin-top: .5rem;
+    color: #53657a;
+    font-size: .85rem;
+    text-align: center;
+}
+
 .project-case-study-body {
     max-width: 760px;
 }
@@ -467,6 +492,10 @@
 @media (max-width: 640px) {
     .more-project-grid {
         grid-template-columns: 1fr;
+    }
+
+    .project-case-study-embed {
+        width: 92vw;
     }
 
     .project-discovery {

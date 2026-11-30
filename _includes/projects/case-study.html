@@ -17,6 +17,17 @@
       {% include components/contact-cta.html text="Contact me about this project" %}
     </header>
 
+    {% if project.embed %}
+    <figure class="project-case-study-embed">
+      <iframe
+        src="{{ project.embed.src | relative_url }}"
+        title="{{ project.embed.title | escape }}"
+        loading="lazy"
+        allowfullscreen></iframe>
+      <figcaption>Playable WebGL build. Use the fullscreen button inside the game for the best experience.</figcaption>
+    </figure>
+    {% endif %}
+
     {% if project.image %}
     <figure class="project-case-study-image">
       <img src="{{ project.image | relative_url }}" alt="{{ project.image_alt | escape }}">
@@ -80,6 +91,29 @@
           {% endif %}
         </ul>
       </section>
+
+      {% if project.screenshots and project.screenshots.size > 0 %}
+      {% assign first_screenshot = project.screenshots | first %}
+      <section aria-labelledby="project-screenshots">
+        <h2 id="project-screenshots">Screenshots</h2>
+        <details class="project-gallery">
+          <summary>
+            <img src="{{ first_screenshot.file | relative_url }}" alt="" loading="lazy">
+            <span>View {{ project.screenshots.size }} screenshots</span>
+          </summary>
+          <div class="project-gallery-grid">
+            {% for screenshot in project.screenshots %}
+            <figure>
+              <a href="{{ screenshot.file | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="Open full-size screenshot: {{ screenshot.caption | escape }}">
+                <img src="{{ screenshot.file | relative_url }}" alt="{{ screenshot.alt | escape }}" loading="lazy">
+              </a>
+              <figcaption>{{ screenshot.caption | escape }}</figcaption>
+            </figure>
+            {% endfor %}
+          </div>
+        </details>
+      </section>
+      {% endif %}
 
       <p class="project-case-study-return"><a href="{{ '/portfolio/' | relative_url }}">Back to portfolio</a></p>
     </div>

@@ -454,9 +454,71 @@ more:
       - Codex
       - Team leadership
     links:
+      - label: View case study
+        url: /projects/rebirth/
+        type: case_study
       - label: Source code
         url: https://github.com/rdgain/Rebirth-Game
         type: repository
+      - label: Full gameplay documentation
+        url: https://github.com/rdgain/Rebirth-Game/blob/master/Documents/Gameplay_implemented.md
+        type: documentation
+    embed:
+      src: /assets/portfolio/rebirth/index.html
+      title: Rebirth playable WebGL build
+    case_study:
+      summary: >
+        A two-temple 2D puzzle-adventure game in which you manipulate light,
+        switches, blocks and clones to unlock each room's chest and reach the
+        altar. The build is playable directly in the browser.
+      why_it_matters: >
+        Rebirth packs spatial puzzles, light routing and clone control into a
+        compact, self-contained game. It shows how a small team can ship a
+        complete title, and how modern tooling can finish and port a legacy
+        project to the web without a plugin.
+      problem: >
+        The game began as a Global Game Jam 2016 prototype and was completed as
+        university coursework. It needed to be finished, modernised to a current
+        Unity version, and made playable in the browser.
+      approach: >
+        I led game design and engineering with six teammates, then independently
+        updated the project to Unity 6, addressed the remaining issues and
+        produced a WebGL build, using Codex in an agentic AI workflow to create
+        the web build. Temple 1 is a hub with four trial rooms covering
+        switches, moving blocks, pits, mirrors and light. Temple 2 adds
+        clone-control puzzles, colour sequences, sliding tiles and a stealth
+        clone that penalises the timer when it spots you.
+      role: >
+        I led game design and engineering for the original team project and
+        later independently modernised the codebase to Unity 6, completed the
+        remaining work and generated the browser build using an agentic AI
+        workflow.
+      outcomes:
+        - A complete two-level game playable in the browser at 80–90% of page width.
+        - Temple 1 and Temple 2 each present a distinct set of switch, mirror, block and clone puzzles.
+        - The project was modernised from the 2016 prototype to Unity 6 and shipped as a WebGL build.
+    screenshots:
+      - file: /assets/portfolio/rebirth/screenshots/Temple_1_Main_Room.png
+        alt: The main altar room in Temple 1
+        caption: The altar hub in Temple 1
+      - file: /assets/portfolio/rebirth/screenshots/Temple_1_Dark_Room.png
+        alt: A darkened trial room in Temple 1
+        caption: A light-based trial in Temple 1
+      - file: /assets/portfolio/rebirth/screenshots/Temple_1_Dark_Region.png
+        alt: A dark region of the Temple 1 map
+        caption: Navigating a dark region
+      - file: /assets/portfolio/rebirth/screenshots/Temple_1_Mirror_Room.png
+        alt: The mirror light puzzle in Temple 1
+        caption: Routing the light beam with mirrors
+      - file: /assets/portfolio/rebirth/screenshots/Temple_2_Main_Room.png
+        alt: The main room in Temple 2
+        caption: The central room in Temple 2
+      - file: /assets/portfolio/rebirth/screenshots/Temple_2_Mirror_Puzzle.png
+        alt: The mirror puzzle in Temple 2
+        caption: Aligning mirrors in Temple 2
+      - file: /assets/portfolio/rebirth/screenshots/Temple_2_Switch_Maze.png
+        alt: The switch maze in Temple 2
+        caption: Solving the switch maze
 
   - id: gvgai
     title: General Video Game AI
