@@ -426,6 +426,7 @@
     left: 50%;
     transform: translateX(-50%);
     width: 85vw;
+    min-width: 100%;
     max-width: 1200px;
     margin: 0 0 2.5rem;
 }
